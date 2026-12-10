@@ -1,0 +1,18 @@
+   {
+    "url" : "https://demoqa.com/automation-practice-form",
+    "firstname" : "neeraj",
+    "lastname" : "tanwar",
+    "email" : "neeraj58tanwar@gmail.com",
+    "gender" :"Male",
+    "mobileno" : "8871309028",
+    "year": "1997",
+    "month":"April",
+    "subjects" : "maths",
+    "hobbies" : ["Sports","Music","Reading"],
+    "file" : "uploadfiles/sample.txt",
+    "currentaddresss"  : "1,Radhaganj,dewas",
+    "state" : "Haryana",
+    "city" : "Karnal"
+    
+   }
+

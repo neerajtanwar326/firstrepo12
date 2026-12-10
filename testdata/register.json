@@ -1,0 +1,16 @@
+{
+    "url" :"https://demoqa.com/automation-practice-form",
+    "firstname" :"neeraj",
+    "lastname" :"tanwar",
+    "email":"neeraj58tanwar@gmial.com",
+    "gender" :"Male",
+    "mobno":"8871309028",
+    "year" :"1997",
+    "month":"April",
+    "subjects":"Maths",
+    "hobbies":["Sports","Reading"],
+    "file":"uploadfiles/sample.txt",
+    "currentaddress":"radhganj",
+    "state":"NCR",
+    "city":"Delhi"
+}

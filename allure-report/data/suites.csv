@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3852","sstest","chromium","2026-12-07","passed","2026-12-07","","demoProgram.spec.ts","",""
+"","2120","autoss","chromium","2026-12-07","passed","2026-12-07","","demoProgram.spec.ts","",""
+"","7331","screenshotbyconfig","chromium","2026-12-07","passed","2026-12-07","","screenshot.spec.ts","",""
+"","4428","pg","chromium","2026-12-07","passed","2026-12-07","","demoProgram.spec.ts","",""
