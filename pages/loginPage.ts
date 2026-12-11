@@ -1,28 +1,28 @@
 import {Page,Locator} from "@playwright/test"
 import data from "../testdata/register.json"
 
-// class LoginPage{
+class LoginPage{
 
-//     page:Page;
-//     username :Locator;
-//     password :Locator;
-//     loginbutton :Locator;
+    page:Page;
+    username :Locator;
+    password :Locator;
+    loginbutton :Locator;
 
-//     constructor (page:Page){
-//         this.page =page;
-//         this.username = page.locator("#user-name");
-//         this.password = page.locator("#password");
-//         this.loginbutton = page.locator("#login-button")
+    constructor (page:Page){
+        this.page =page;
+        this.username = page.locator("#user-name");
+        this.password = page.locator("#password");
+        this.loginbutton = page.locator("#login-button")
 
-//     }
-//     async loginMethods(url:string,username:string,password:string){
-//         await this.page.goto(url);
-//         await this.username.fill("standard_user");
-//         await this.password.fill("secret_sauce");
-//         await this.loginbutton.click();
-//     }
-// }
-// export default LoginPage;
+    }
+    async loginMethods(url:string,username:string,password:string){
+        await this.page.goto(url);
+        await this.username.fill("standard_user");
+        await this.password.fill("secret_sauce");
+        await this.loginbutton.click();
+    }
+}
+export default LoginPage;
 
 //register class
 class Reg{
