@@ -7,7 +7,7 @@ class LoginPage{
     username :Locator;
     password :Locator;
     loginbutton :Locator;
-    assertion:Locator;
+    assertion :Locator;
 
     constructor (page:Page){
         this.page =page;
